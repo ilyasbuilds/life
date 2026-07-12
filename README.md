@@ -39,8 +39,3 @@ For example:
 ```
 
 The input file is a plain-text pattern that uses `x` for live cells and `o` for dead cells. Two examples, `test1.txt` and `test2.txt`, are included in the `Life` directory.
-
-## What I learned
-
-This project helped me understand dynamic memory allocation, pointers, multidimensional arrays, file input, and debugging segmentation faults. 
-# life
